@@ -1,0 +1,66 @@
+body {
+    text-align: center;
+    font-family: Arial;
+    background: #eee;
+}
+
+h2 {
+    font-weight: normal;
+}
+
+.table {
+    display: grid;
+    grid-template-columns: repeat(11, 60px);
+    justify-content: center;
+}
+
+.cell, .header, .side {
+    width: 60px;
+    height: 60px;
+    border: 1px solid black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+}
+
+/* Headers */
+.header, .side {
+    background: #ddd;
+}
+
+/* Column colors */
+.cell:nth-child(11n+2) { background: red; }
+.cell:nth-child(11n+3) { background: yellow; }
+.cell:nth-child(11n+4) { background: lime; }
+.cell:nth-child(11n+5) { background: orange; }
+.cell:nth-child(11n+6) { background: blue; color:white;}
+.cell:nth-child(11n+7) { background: purple; color:white;}
+.cell:nth-child(11n+8) { background: green; color:white;}
+.cell:nth-child(11n+9) { background: brown; color:white;}
+.cell:nth-child(11n+10){ background: skyblue; }
+.cell:nth-child(11n+11){ background: crimson; color:white; }
+
+/* Perfect circle with number inside */
+.odd {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+}
+
+.odd::before {
+    content: "";
+    position: absolute;
+    width: 42px;
+    height: 42px;
+    background: white;
+    border-radius: 50%;
+    border: 3px solid black;
+    z-index: 0;
+}
+
+.odd {
+    z-index: 1;
+}
